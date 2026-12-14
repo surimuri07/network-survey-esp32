@@ -18,7 +18,7 @@ extern "C" {
 
 #define CP_MAX_CHANNELS 64
 #define CP_DEFAULT_DWELL_24_MS 250
-#define CP_DEFAULT_DWELL_5_MS 150
+#define CP_DEFAULT_DWELL_5_MS 250
 #define CP_MIN_DWELL_MS 50
 #define CP_MAX_DWELL_MS 5000
 
