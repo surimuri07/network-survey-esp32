@@ -5,8 +5,8 @@
 // 20 MHz primaries of 5 GHz capable chips (ESP32-C5: 5180 to 5885 MHz).
 static const uint8_t CH_5G[] = {
     36, 40, 44, 48, 52, 56, 60, 64,
-    100, 104, 108, 112, 116, 120, 124, 128, 132, 136, 140, 144,
-    149, 153, 157, 161, 165, 169, 173, 177,
+    100, 104, 108, 112, 116, 120, 124, 128, 132, 136, 140,
+    149, 153, 157, 161, 165,
 };
 #define CH_24_LAST 13  // The board's receive-only country config enables 1 to 13
 
